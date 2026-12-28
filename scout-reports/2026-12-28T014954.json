@@ -1,0 +1,67 @@
+{
+  "at": "2026-12-28T01:49:54.252Z",
+  "dryRun": false,
+  "candidates": [
+    "openrouter:~recursive/flint-latest:free",
+    "openrouter:z-ai/glm-5.3:free"
+  ],
+  "outcomes": [
+    {
+      "model": "openrouter:~recursive/flint-latest:free",
+      "case": "seeded-bug",
+      "pass": true,
+      "detail": "tests pass",
+      "durationMs": 92853,
+      "rateLimited": false
+    },
+    {
+      "model": "openrouter:~recursive/flint-latest:free",
+      "case": "multi-file",
+      "pass": true,
+      "detail": "tests pass",
+      "durationMs": 174996,
+      "rateLimited": false
+    },
+    {
+      "model": "openrouter:~recursive/flint-latest:free",
+      "case": "read-only-report",
+      "pass": false,
+      "detail": "timed out; report.json missing",
+      "durationMs": 300060,
+      "rateLimited": false
+    },
+    {
+      "model": "openrouter:z-ai/glm-5.3:free",
+      "case": "preflight",
+      "pass": false,
+      "detail": "rate_limited",
+      "durationMs": 0,
+      "rateLimited": true
+    }
+  ],
+  "scores": [
+    {
+      "model": "gemini:gemini-flash-lite-latest",
+      "passes": 6,
+      "total": 6,
+      "avgMs": 10482
+    },
+    {
+      "model": "gemini:gemini-flash-latest",
+      "passes": 6,
+      "total": 6,
+      "avgMs": 31370
+    },
+    {
+      "model": "openrouter:~recursive/flint-latest:free",
+      "passes": 2,
+      "total": 3,
+      "avgMs": 189303
+    }
+  ],
+  "chain": [
+    "gemini:gemini-flash-lite-latest",
+    "openrouter:~recursive/flint-latest:free",
+    "gemini:gemini-flash-latest"
+  ]
+}

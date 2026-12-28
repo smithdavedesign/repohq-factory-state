@@ -1,0 +1,107 @@
+{
+  "at": "2026-12-28T01:13:30.580Z",
+  "dryRun": false,
+  "candidates": [
+    "gemini:gemini-flash-lite-latest",
+    "openrouter:particle-ai/particle-1:free",
+    "gemini:gemini-flash-latest",
+    "openrouter:~z-ai/glm-latest:free"
+  ],
+  "outcomes": [
+    {
+      "model": "gemini:gemini-flash-lite-latest",
+      "case": "seeded-bug",
+      "pass": true,
+      "detail": "tests pass",
+      "durationMs": 9466,
+      "rateLimited": false
+    },
+    {
+      "model": "gemini:gemini-flash-lite-latest",
+      "case": "multi-file",
+      "pass": true,
+      "detail": "tests pass",
+      "durationMs": 11086,
+      "rateLimited": false
+    },
+    {
+      "model": "gemini:gemini-flash-lite-latest",
+      "case": "read-only-report",
+      "pass": true,
+      "detail": "2 findings, 2/2 seeded issues found",
+      "durationMs": 8985,
+      "rateLimited": false
+    },
+    {
+      "model": "openrouter:particle-ai/particle-1:free",
+      "case": "preflight",
+      "pass": false,
+      "detail": "rate_limited",
+      "durationMs": 0,
+      "rateLimited": true
+    },
+    {
+      "model": "gemini:gemini-flash-latest",
+      "case": "seeded-bug",
+      "pass": true,
+      "detail": "tests pass",
+      "durationMs": 17476,
+      "rateLimited": false
+    },
+    {
+      "model": "gemini:gemini-flash-latest",
+      "case": "multi-file",
+      "pass": true,
+      "detail": "tests pass",
+      "durationMs": 39668,
+      "rateLimited": false
+    },
+    {
+      "model": "gemini:gemini-flash-latest",
+      "case": "read-only-report",
+      "pass": true,
+      "detail": "2 findings, 2/2 seeded issues found",
+      "durationMs": 31966,
+      "rateLimited": false
+    },
+    {
+      "model": "openrouter:~z-ai/glm-latest:free",
+      "case": "preflight",
+      "pass": false,
+      "detail": "rate_limited",
+      "durationMs": 0,
+      "rateLimited": true
+    }
+  ],
+  "scores": [
+    {
+      "model": "gemini:gemini-flash-lite-latest",
+      "passes": 9,
+      "total": 9,
+      "avgMs": 10519
+    },
+    {
+      "model": "gemini:gemini-flash-latest",
+      "passes": 9,
+      "total": 9,
+      "avgMs": 33961
+    },
+    {
+      "model": "openrouter:~recursive/flint-latest:free",
+      "passes": 3,
+      "total": 3,
+      "avgMs": 65882
+    },
+    {
+      "model": "openrouter:recursive/flint-v1.1:free",
+      "passes": 3,
+      "total": 3,
+      "avgMs": 116572
+    }
+  ],
+  "chain": [
+    "gemini:gemini-flash-lite-latest",
+    "openrouter:~recursive/flint-latest:free",
+    "gemini:gemini-flash-latest"
+  ]
+}
